@@ -61,7 +61,7 @@
     blender
 
     # Music related
-    lrcget # get synced song lyrics + embed them into the music file
+    # lrcget # get synced song lyrics + embed them into the music file # broken
     picard # song metadata
   ];
 
