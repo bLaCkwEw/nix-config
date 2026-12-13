@@ -14,6 +14,7 @@
     # ./modules/mutter-egl-fix.nix
     ./modules/docker.nix
     ./modules/nuphy.nix
+    ./modules/v4l2loopback.nix
   ];
 
   # Bootloader
@@ -164,6 +165,7 @@
         "wheel"
         "audio"
         "input"
+        "video"
       ];
       # packages = with pkgs; [ ];
       shell = pkgs.fish;

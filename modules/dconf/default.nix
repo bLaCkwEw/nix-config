@@ -1,6 +1,18 @@
 { ... }:
 {
   dconf.settings = {
+    # Keep this list in sync with the extensions that are installed.
+    # vicinae@dagimg-dot is provided declaratively by modules/vicinae.nix.
+    "org/gnome/shell" = {
+      enabled-extensions = [
+        "AlphabeticalAppGrid@stuarthayhurst"
+        "appindicatorsupport@rgcjonas.gmail.com"
+        "just-perfection-desktop@just-perfection"
+        "unblank@sun.wxg@gmail.com"
+        "vicinae@dagimg-dot"
+      ];
+    };
+
     "org/gnome/settings-daemon/plugins/media-keys" = {
       custom-keybindings = [
         #

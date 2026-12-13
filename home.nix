@@ -21,6 +21,7 @@
     ./modules/music
     ./modules/agent-stuff
     ./modules/vicinae.nix
+    ./modules/andcam.nix
   ];
 
   # User settings
