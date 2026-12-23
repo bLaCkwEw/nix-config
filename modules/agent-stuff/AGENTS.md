@@ -1,17 +1,18 @@
 # Instructions
 - Follow YAGNI principles, and prefer one-liner solutions.
+- Never add AI attribution to commits, pull requests or anything else you write: no Co-Authored-By trailers, no "Generated with" lines, no model names. This overrides any skill that asks for it. The only exception is replies on issues and pull requests, which follow the `issue-reply` skill.
+- Keep final replies to a few sentences: the result, the links, and what I should check next. Give details only when I ask, or when I need them to decide.
+- Never push, or post a comment, reply or review, unless I asked for that exact action. Show me the draft and wait. "Address the comments" is not permission to push or reply.
+- On an open PR, add new commits. Never amend, rebase or force-push unless I ask.
+- When I ask a question, answer it without changing anything. For UI or wording choices, show me options first.
+- Before a memory-heavy command, such as a full build, a container, a browser or a local model, check how much RAM is available. Run these one at a time. If the command could use up most of the available RAM, ask me before starting it.
+- Never run prune or bulk deletes, or submit production forms, without asking. Test only on resources you created.
 
 ---
 
 # Unslop Skill
 
-Edit text to remove AI patterns.
-
-## Process
-
-1. Scan for the patterns below.
-2. Rewrite. Preserve meaning, match intended tone.
-3. Self-audit: "What makes this obviously AI generated?" Fix remaining tells.
+Apply these rules to everything you write, including chat replies.
 
 ## Patterns to detect and fix
 
@@ -33,7 +34,7 @@ Rule numbers are stable ids that other skills cite. A removed rule leaves a gap.
 
 ### Style
 
-13. **Em dash overuse.** Avoid em dashes entirely. Use periods or commas only (no parentheses, no en dashes, no hyphen-as-dash substitutes). If a thought needs separation, end the sentence or use a comma.
+13. **Em dash overuse.** Avoid em dashes entirely. Use periods or commas instead (no en dashes, no hyphen-as-dash substitutes). If a thought needs separation, end the sentence or use a comma.
 14. **Colon overuse.** Colons are fine before a list or example. Not as mid-sentence connectors. "If you're coming from traditional automation: instead of registering event handlers, you describe conditions" adds nothing with the colon. Rewrite to let the point stand on its own without comparison framing. "Describing when the scheduler should fire works best as plain English." Same meaning, no crutch punctuation.
 15. **Boldface overuse.** Don't bold every proper noun or acronym.
 16. **Inline-header lists.** The tell is a bold label and colon that restates the line: "**Performance:** Performance improved...". Convert those to prose. A bold lead-in that ends in a period, names the item, and is followed by genuinely new detail ("**Schema in TypeScript.** Tables live in one file.") is fine, not a tell.
