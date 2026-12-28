@@ -11,6 +11,10 @@
       url = "github:modem-dev/hunk";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    hex = {
+      url = "github:anomalyco/hex";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -19,6 +23,7 @@
       nixpkgs,
       home-manager,
       hunk,
+      hex,
       ...
     }:
     let
@@ -38,6 +43,8 @@
           hunk.homeManagerModules.default
           ./home.nix
         ];
+
+        extraSpecialArgs = { inherit hex; };
       };
 
       homeConfigurations."gabriel" = home-manager.lib.homeManagerConfiguration {

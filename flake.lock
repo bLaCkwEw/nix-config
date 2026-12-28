@@ -46,7 +46,49 @@
         "type": "github"
       }
     },
+    "hex": {
+      "inputs": {
+        "home-manager": "home-manager",
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798481908,
+        "narHash": "sha256-xnVwnDBdNrguvWBFUOvQsH0cqgKgYwno9QMsKPdNshU=",
+        "owner": "anomalyco",
+        "repo": "hex",
+        "rev": "02da46dba7b7e4ce07b0882f9e2329590b09a983",
+        "type": "github"
+      },
+      "original": {
+        "owner": "anomalyco",
+        "repo": "hex",
+        "type": "github"
+      }
+    },
     "home-manager": {
+      "inputs": {
+        "nixpkgs": [
+          "hex",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796401240,
+        "narHash": "sha256-glxniXYcE4w6t5i0SSfl2iRT1iNcT6n4J52KEZayFDA=",
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "rev": "d1cf0f656eb69a0d2806b8ca8c58eeaabb71de7c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "type": "github"
+      }
+    },
+    "home-manager_2": {
       "inputs": {
         "nixpkgs": [
           "nixpkgs"
@@ -136,7 +178,8 @@
     },
     "root": {
       "inputs": {
-        "home-manager": "home-manager",
+        "hex": "hex",
+        "home-manager": "home-manager_2",
         "hunk": "hunk",
         "nixpkgs": "nixpkgs"
       }

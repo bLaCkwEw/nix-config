@@ -21,6 +21,7 @@
     ./modules/music
     ./modules/agent-stuff
     ./modules/vicinae.nix
+    ./modules/anomalyco.nix
     ./modules/andcam.nix
   ];
 
