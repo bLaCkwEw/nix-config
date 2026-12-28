@@ -27,6 +27,9 @@
     lazygit = {
       enable = true;
       enableFishIntegration = true;
+      settings = {
+        update.method = "never";
+      };
     };
 
     # Hunk Diff
