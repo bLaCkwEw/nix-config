@@ -11,6 +11,7 @@
     # ./modules/vm.nix
     ./modules/remove-gnome-bloat.nix
     ./modules/nvidia.nix
+    ./modules/nvidia-580-linux-7.4.nix
     # ./modules/mutter-egl-fix.nix
     ./modules/docker.nix
     ./modules/nuphy.nix
